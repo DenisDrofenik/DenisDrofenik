@@ -1,24 +1,29 @@
-# Denis Drofenik
+# Hi, I'm Denis 👋
 
 20-year-old computer science student at FERI.
 
-I mostly work on **web development** and **C#**. I enjoy side projects, games, and experimenting with tech that interests me.
+Most of my time goes into **web development** and **C#**. Outside of school I work on side projects, play games and experiment with whatever tech catches my interest.
 
-## Tech stack
+## What I work with
 
 - **Frontend:** HTML, CSS, JavaScript/TypeScript, React, Bootstrap
 - **Backend:** C#, MySQL
 - **Tools:** GitHub, VS Code, Docker, Linux
 - **Other:** Minecraft development
 
-You can find projects on my [portfolio](https://portfolio-denisdrofenik-projects.vercel.app).
+You can see project on my [portfolio](https://portfolio-denisdrofenik-projects.vercel.app).
 
-## AI
+## How I use AI
 
-I use AI to explore ideas and help with development, but I reason through problems myself, review the code, and take responsibility for the result.
+AI helps me explore ideas and speed up development, but I think through problems myself, review the code and own the result.
+
+## Stats
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=DenisDrofenik&show_icons=true&theme=github_dark&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DenisDrofenik&layout=compact&theme=github_dark&hide_border=true)
 
 ## Contact
 
-Most active on Discord: `mrdenis_`
+Easiest way to reach me is Discord: `mrdenis_`
 
 [Email](mailto:tvoj@email.com) · [Portfolio](https://portfolio-denisdrofenik-projects.vercel.app)
